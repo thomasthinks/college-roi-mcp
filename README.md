@@ -41,7 +41,7 @@ Any other MCP client: run `npx -y college-roi-mcp` over stdio.
 | `out_of_state_penalty` | Public four-years ranked by how much 30-yr projected net value a non-resident gives up vs a resident. |
 | `get_api_info` | Metadata for the underlying API: endpoints, license, DOI, attribution. |
 
-All dollar figures are lifetime/30-year totals in USD. List responses are compact projections with `limit` controls so they stay small in agent contexts; detail tools return the full upstream record.
+Net value and ROI figures are 30-year or lifetime totals in USD; tuition and median earnings are annual figures. List responses are compact projections with `limit` controls so they stay small in agent contexts; detail tools return the full upstream record.
 
 Note the envelope: this server's college list holds only the 500 four-year colleges with the largest FREOPP program coverage that also clear our data gates and show a positive 30-year net value. Absence from the list is a coverage statement, not a verdict.
 

@@ -71,8 +71,8 @@ const server = new McpServer(
     instructions:
       "Query U.S. college-ROI data: 30-year projected net value after costs and loans for 500 four-year colleges, " +
       "lifetime ROI for 19 bachelor's-degree major categories and 115 CIP subfields, per-state " +
-      "best-value rankings, and the out-of-state tuition penalty ranking. All dollar figures are " +
-      "lifetime/30-year totals in USD. Start with list_majors or search_colleges to find slugs, " +
+      "best-value rankings, and the out-of-state tuition penalty ranking. Net value and ROI figures are " +
+      "30-year or lifetime totals in USD; tuition and median earnings are annual figures. Start with list_majors or search_colleges to find slugs, " +
       `then get_major / get_college for full detail. ${ATTRIBUTION}`,
   }
 );

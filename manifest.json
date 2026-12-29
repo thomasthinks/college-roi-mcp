@@ -3,7 +3,7 @@
   "name": "college-roi-mcp",
   "display_name": "College ROI",
   "version": "1.0.4",
-  "description": "U.S. college ROI data: 30-year projected net value for 500 colleges, lifetime ROI for 134 majors, best-value and out-of-state-penalty rankings. Free, keyless, CC BY 4.0.",
+  "description": "U.S. college ROI data: 30-year projected net value for 500 colleges, lifetime ROI for 19 major categories and 115 subfields, best-value and out-of-state-penalty rankings. Free, keyless, CC BY 4.0.",
   "author": {
     "name": "LE TEEN",
     "url": "https://le-teen.com"

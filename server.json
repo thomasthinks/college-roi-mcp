@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.le-teen/college-roi-mcp",
-  "description": "U.S. college ROI: 30-yr projected net value, 500 colleges; lifetime ROI, 134 majors. Keyless.",
+  "description": "U.S. college ROI: 30-yr projected net value, 500 colleges; ROI for 115 major subfields. Keyless.",
   "repository": {
     "url": "https://github.com/thomasthinks/college-roi-mcp",
     "source": "github"
