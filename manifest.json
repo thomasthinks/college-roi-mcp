@@ -2,8 +2,8 @@
   "manifest_version": "0.2",
   "name": "college-roi-mcp",
   "display_name": "College ROI",
-  "version": "1.0.3",
-  "description": "U.S. college ROI data: 30-year NPV for 500 colleges, lifetime ROI for 134 majors, best-value and out-of-state-penalty rankings. Free, keyless, CC BY 4.0.",
+  "version": "1.0.4",
+  "description": "U.S. college ROI data: 30-year projected net value for 500 colleges, lifetime ROI for 134 majors, best-value and out-of-state-penalty rankings. Free, keyless, CC BY 4.0.",
   "author": {
     "name": "LE TEEN",
     "url": "https://le-teen.com"
@@ -24,7 +24,7 @@
       ]
     }
   },
-  "long_description": "30-year NPV for 500 U.S. four-year colleges (resident & non-resident), lifetime ROI for 19 major categories + 115 CIP subfields, per-state best-value rankings, and the out-of-state tuition penalty. Wraps the free, keyless LE TEEN College ROI API (CC BY 4.0, FREOPP/IPEDS/BEA-derived, DOI 10.5281/zenodo.21351602).",
+  "long_description": "30-year projected net value after costs and loans for 500 U.S. four-year colleges (resident & non-resident), lifetime ROI for 19 major categories + 115 CIP subfields, per-state best-value rankings, and the out-of-state tuition penalty. Wraps the free, keyless LE TEEN College ROI API (CC BY 4.0, FREOPP/IPEDS/BEA-derived, DOI 10.5281/zenodo.21351602).",
   "keywords": [
     "education",
     "college",
@@ -108,7 +108,7 @@
     },
     {
       "name": "search_colleges",
-      "description": "Search the 500 largest-coverage U.S. four-year colleges that clear the positive-NPV envelope. Each row: 30-year NPV at resident and non-resident pricing, total cost of attendance, median earnings 10 years after entry, and break-even age. Filter by name substring, state, and control; sorted by resident NPV descending unless overridden. Use the returned slug with get_college.",
+      "description": "Search the 500 largest-coverage U.S. four-year colleges that clear the positive-net-value envelope. Each row: 30-year projected net value after costs and loans at resident and non-resident pricing, total cost of attendance, median earnings 10 years after entry, and break-even age. Filter by name substring, state, and control; sorted by resident net value descending unless overridden. Use the returned slug with get_college.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -155,7 +155,7 @@
     },
     {
       "name": "get_college",
-      "description": "Full record for one college by slug (e.g. 'university-of-michigan-ann-arbor'): 30-year NPV at resident and non-resident pricing, total cost of attendance both ways, median earnings 10 years after entry, break-even age, IPEDS unitid, and FREOPP program coverage. Accepts a plain name and will slugify it; use search_colleges to discover slugs.",
+      "description": "Full record for one college by slug (e.g. 'university-of-michigan-ann-arbor'): 30-year projected net value after costs and loans at resident and non-resident pricing, total cost of attendance both ways, median earnings 10 years after entry, break-even age, IPEDS unitid, and FREOPP program coverage. Accepts a plain name and will slugify it; use search_colleges to discover slugs.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -173,7 +173,7 @@
     },
     {
       "name": "best_value_colleges",
-      "description": "Each U.S. state's best-value four-year colleges at resident pricing, ranked by 30-year NPV (top 15 per state). Pass a state for its full list; omit it for a nationwide summary (every state's top pick).",
+      "description": "Each U.S. state's best-value four-year colleges at resident pricing, ranked by 30-year projected net value (top 15 per state). Pass a state for its full list; omit it for a nationwide summary (every state's top pick).",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -190,7 +190,7 @@
     },
     {
       "name": "out_of_state_penalty",
-      "description": "U.S. public four-year colleges ranked by the out-of-state penalty: how much 30-year NPV a non-resident gives up versus a resident at the same school. Includes both NPVs and both tuition figures per row.",
+      "description": "U.S. public four-year colleges ranked by the out-of-state penalty: how much 30-year projected net value a non-resident gives up versus a resident at the same school. Includes both net values and both tuition figures per row.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -199,7 +199,7 @@
             "minimum": 1,
             "maximum": 100,
             "default": 25,
-            "description": "Max rows returned (77 total)."
+            "description": "Max rows returned (445 total)."
           },
           "state": {
             "type": "string",

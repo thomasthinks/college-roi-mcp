@@ -14,6 +14,8 @@ const RETIRED = [
   { re: /% of programs that never break even/i, why: "pct_never_breakeven is a share of graduate cohort weight, not of programs (2026-10-21 README; src 2026-11-10)" },
   { re: /% never break even/i, why: "unqualified; say whose share: graduates in programs that never break even (2026-10-21)" },
   { re: /1,?656/, why: "1,656 is four-years with FREOPP earnings, not the envelope's denominator; the API states coverage itself (2026-10-21)" },
+  // Upper-case only, so API field names (npv_30yr_*) and the lower-case "npv" keyword pass.
+  { re: /\bNPVs?\b|[Nn]et[- ][Pp]resent[- ][Vv]alue/, why: "the figure is not discounted; say 30-year projected net value (2026-12-29)" },
 ];
 
 const SURFACES = ["src", "dist", "README.md", "package.json", "manifest.json", "server.json", "smithery.yaml", "glama.json"];
